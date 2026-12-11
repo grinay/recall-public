@@ -6,6 +6,81 @@
     <description>Recall release feed</description>
     <language>en</language>
     <item>
+      <title>Version 0.48.0</title>
+      <pubDate>Fri, 11 Dec 2026 11:18:34 +0000</pubDate>
+      <sparkle:version>95</sparkle:version>
+      <sparkle:shortVersionString>0.48.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h1>Recall 0.48.0</h1>
+<p>Recall now understands the Claude desktop app, works properly across several screens, and interrupts you less. A return brings back the right windows.</p>
+<h2>Claude desktop</h2>
+<p>The Claude app's window is always called "Claude", so Recall could not tell one chat from another. Now it can.</p>
+<ul>
+<li><strong>A Claude Code session in the app counts as work on its repository</strong>, like the same session in VS Code or a terminal.</li>
+<li><strong>Each chat is its own piece of work</strong>, named by the chat's title.</li>
+<li><strong>A return reopens the exact chat or session</strong>, not just the app.</li>
+</ul>
+<h2>Several screens</h2>
+<ul>
+<li><strong>Recall looks at the screen your window is on.</strong> With more than one display it used to look at the first one, whatever you were working on, and could file your wallpaper as a task.</li>
+</ul>
+<h2>Returning to work</h2>
+<ul>
+<li><strong>A return offers the work the thread was made of.</strong> A short thread in your editor could offer a browser tab that happened to be open in the background. The checklist now lists what you actually worked in.</li>
+<li><strong>Minimized windows come back.</strong> When an app's windows were all in the Dock, a return brought the app forward and showed nothing. Its window now comes out of the Dock. The same goes for Recall's own windows.</li>
+<li><strong>Chat tabs with long titles are recognised.</strong> An agent chat whose tab title the editor cut short ("Live call voice-to-text …") is now matched to its session.</li>
+<li><strong>"Take me back" goes to the work the nudge names</strong>, not to the page that distracted you.</li>
+</ul>
+<h2>Fewer interruptions</h2>
+<ul>
+<li><strong>Nothing pops up during a call.</strong> While you are in a Zoom, Teams, FaceTime or Webex meeting, or in a Google Meet or Zoom call in your browser, Recall holds its own panels back, so nothing of yours appears on a shared screen. Anything you open yourself (⌥⌘R, ⌥⌘B) still works. Calls in Telegram, Slack, Discord and WhatsApp are not recognised yet.</li>
+<li><strong>The agent question is asked far less.</strong> "Let Claude Code save where it left off in this repo?" could appear many times a day. It now appears at most once a day, only for a git repository, and stops after you close it twice without answering. Any other folder can be added in Settings → Integrations.</li>
+<li><strong>Leave a note always opens.</strong> ⌥⌘B used to do nothing when no work was open yet. It now opens every time, and the note goes onto what you do next.</li>
+</ul>
+<h2>Reading your screen</h2>
+<ul>
+<li><strong>Recall waits for you to stop typing.</strong> A screenshot taken mid-word could turn an unsent draft into a promise. Recall now waits for a short pause in typing before it looks.</li>
+<li><strong>More browsers.</strong> Dia, Comet, Vivaldi and Tabbit are read as browsers, so their pages are told apart.</li>
+<li><strong>Herdr.</strong> Each Herdr space and tab is filed under its own repository.</li>
+</ul>
+<h2>Projects</h2>
+<ul>
+<li><strong>Chats are filed under the project they belong to.</strong> A chat has no folder or file to tie it to a project, so chat work often ended up under "Other" or the wrong project. When a Slack channel, a Slack person or a Teams chat keeps turning out to be one project's work, Recall now files it there by itself, and asks from that chat follow. Move one such thread to another project and Recall takes that as your answer for the whole chat.</li>
+</ul>
+<ul>
+<li><strong>Telegram chats too.</strong> Recall now reads which Telegram chat is open, in the app or in Telegram Web, without the Telegram integration. A Telegram chat is filed like a Slack channel: move one ask from a group to a project and the group's other asks follow, whoever wrote them.</li>
+</ul>
+<ul>
+<li><strong>A new repository gets its own project.</strong> Work in a repository Recall had not seen before was sometimes filed under another project. It now stays unfiled until there is enough of it, then gets a project named after its folder.</li>
+</ul>
+<h2>Asks from chats</h2>
+<ul>
+<li><strong>"Ignore" takes an ask out of sight.</strong> "Not a commitment" is now called Ignore. An ignored ask used to leave its chat behind as a work row on Today, where it could only be marked done. Now the chat row goes too. Its time still counts.</li>
+<li><strong>The same ask, once.</strong> When someone asks again in other words, Recall now updates the ask it already has instead of listing a second one. Repeats already on your list are folded into the oldest when you update.</li>
+<li><strong>Recall learns which chats are not work.</strong> Ignore two asks from the same person in the same chat app (not Slack, Teams or email), and Recall takes it that this chat belongs to no project. Move one of their asks to a project to change your mind.</li>
+<li><strong>"Include personal chats."</strong> A new switch in Settings → Integrations → Chats. Turn it off and chats that belong to no project, such as family or friends, add no asks and no rows anywhere. Their time still counts. Slack, Teams and email always count as work.</li>
+</ul>
+<h2>Your agents can read what Recall knows, if you say so</h2>
+<p>Settings → Integrations → Coding agents has a new switch per agent, "Let it read your Recall data", off by default. On, the agent can look up your work history, notes and what people asked you, to help you from it. The switch tells you first exactly what is read and where it goes, and every read is listed under "What agents read".</p>
+<h2>Privacy</h2>
+<ul>
+<li><strong>Chat messages leave your Mac only when you say so.</strong> A bug report with "Activity data" on now includes what Recall read in your chats, so a wrong ask can be fixed; the form says so next to that option. If you already share diagnostics, Today asks you once whether to include chat messages. You can change it any time in Settings → Privacy. Call content is never included.</li>
+</ul>
+<h2>Smaller things</h2>
+<ul>
+<li><strong>Recall offers to start when you log in.</strong> Recall only sees your work while it is running. If it is not set to start with your Mac, it now offers to, once a day, and stops after you say "Not now" twice.</li>
+<li>Chats in Telegram and other personal apps are no longer filed under a project because of a word in them. Ignoring someone twice keeps them out of your projects.</li>
+<li>Recall no longer asks its model about the same unchanged thread every few minutes, which wasted battery on some Macs.</li>
+<li>Recall's windows no longer follow you to every desktop. A window still opens where you are, then stays on that desktop like any other window.</li>
+<li>The community link in the app points to the current Telegram group.</li>
+<li>When Recall splits your work into a new thread, the new thread now starts when the new work began, not a minute or more later.</li>
+<li>Coding agents can keep up to 50 open tasks per project (was 20). A task nobody has touched for two weeks is closed by itself, and agents are told to close a task once their part is done.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/grinay/recall-public/releases/download/v0.48.0/Recall-0.48.0.dmg" sparkle:edSignature="cLzskVMypmDyoMzQ5N3B4dQ+hTCyXUIf1b8hRpGEcFBEA939FEdTI17n06wHcFOBL/ud3fEiBO/QsFluJqiICA==" length="27163729" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 0.47.0</title>
       <pubDate>Thu, 19 Nov 2026 17:58:30 +0000</pubDate>
       <sparkle:version>87</sparkle:version>
